@@ -5,6 +5,8 @@ import TechStack from "./components/TechStack";
 import Skills from "./components/Skills";
 import Qualification from "./components/Qualification";
 import Projects from "./components/Projects";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
 export default function HomePage() {
   return (
@@ -13,9 +15,11 @@ export default function HomePage() {
       <Hero />
       <About />
       <TechStack />
-      <Skills/>
+      <Skills />
       <Qualification />
       <Projects />
+      <Contact />
+      <Footer />
     </main>
   );
 }
