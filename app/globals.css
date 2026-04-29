@@ -34,7 +34,7 @@ body {
 }
 
 .container-custom {
-  width: min(1140px, calc(100% - 32px));
+  width: min(1280px, calc(100% - 32px));
   margin: 0 auto;
 }
 

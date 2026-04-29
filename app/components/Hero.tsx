@@ -26,7 +26,7 @@ export default function Hero() {
       id="home"
       className="relative min-h-screen overflow-hidden portfolio-bg pt-28"
     >
-      <div className="container-custom grid min-h-[calc(100vh-112px)] items-center gap-14 lg:grid-cols-2">
+      <div className="container-custom grid min-h-[calc(100vh-112px)] items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
         <div>
           <motion.div
             initial={{ opacity: 0, y: 18 }}
@@ -101,8 +101,8 @@ export default function Hero() {
         >
           <div className="absolute h-[300px] w-[300px] rounded-full bg-blue-500/30 blur-[120px]" />
 
-          <div className="relative rounded-[30px] p-6 glass-card">
-            <div className="relative mx-auto h-[260px] w-[220px] overflow-hidden rounded-2xl border border-white/10">
+          <div className="relative w-full max-w-[430px] rounded-[34px] p-7 glass-card">
+            <div className="relative mx-auto h-[360px] w-[300px] overflow-hidden rounded-[26px] border border-white/10 md:h-[420px] md:w-[340px]">
               <Image
                 src="/hero-main.jpg"
                 alt="J@far Shaikh"
