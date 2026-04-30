@@ -62,6 +62,23 @@ Designed to showcase my skills, projects, and services in a **modern, animated, 
 
 ## 📁 Folder Structure
 
+📬 Contact Me
+<p align="center"> <a href="https://www.linkedin.com/in/jafar-sheikh/"> <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /> </a> <a href="https://www.fiverr.com/users/jafarsheikh/"> <img src="https://img.shields.io/badge/Fiverr-Hire%20Me-green?style=for-the-badge&logo=fiverr" /> </a> <a href="https://www.upwork.com/freelancers/~013bed4716411f1e60"> <img src="https://img.shields.io/badge/Upwork-Available-brightgreen?style=for-the-badge&logo=upwork" /> </a> </p>
+💡 My Skills
+Full Stack Web Development
+WordPress Development
+Reputation Management
+AI Social Media Management
+Media Buying
+🧠 Philosophy
+
+"I don’t just build websites — I build digital experiences that convert visitors into clients."
+
+⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
+
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=120&section=footer"/> </p> ```
 ```bash
 app/
 components/
